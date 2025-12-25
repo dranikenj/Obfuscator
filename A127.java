@@ -1,0 +1,1 @@
+public class A127{public static void main(String[] args){int v0=10;int v1=20;int v2=v0+v1;System.out.println(v2);}}
